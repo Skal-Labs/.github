@@ -1,0 +1,39 @@
+---
+name: Bug Report
+about: Report a bug to help us improve
+title: '[BUG] '
+labels: bug
+assignees: ''
+---
+
+## Description
+
+<!-- Clear description of the bug -->
+
+## Steps to Reproduce
+
+1.
+2.
+3.
+
+## Expected Behavior
+
+<!-- What should happen -->
+
+## Actual Behavior
+
+<!-- What actually happens -->
+
+## Environment
+
+- OS: [e.g., Windows 10, macOS 12, Ubuntu 22.04]
+- Python/Node version:
+- Package version:
+
+## Screenshots
+
+<!-- If applicable -->
+
+## Additional Context
+
+<!-- Any other relevant information -->
